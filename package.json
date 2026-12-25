@@ -1,0 +1,25 @@
+{
+  "name": "vulnatlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node --experimental-strip-types scripts/build.mjs",
+    "build:public": "npm run build",
+    "start": "npm run build && node scripts/start.mjs",
+    "test": "npm run build && node --experimental-strip-types --test tests/web/unit/*.test.mjs tests/web/integration/*.test.mjs tests/web/e2e/*.test.mjs",
+    "test:public": "npm run build && node --experimental-strip-types --test tests/web/e2e/public.test.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.x",
+    "axe-core": "4.10.3",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.58.2",
+    "typescript": "5.9.3"
+  }
+}
