@@ -1,17 +1,88 @@
 {
   "framework": null,
-  "installCommand": "npm ci --ignore-scripts --no-audit --no-fund",
-  "buildCommand": "npm run build:public",
-  "outputDirectory": "dist/public",
+  "installCommand": "",
+  "buildCommand": "node scripts/static-rc3.mjs",
+  "outputDirectory": "dist/rc3",
   "cleanUrls": true,
-  "redirects": [{ "source": "/explorar", "destination": "/explorar/", "permanent": false }],
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/explorar/",
+      "permanent": false
+    },
+    {
+      "source": "/index",
+      "destination": "/explorar/",
+      "permanent": false
+    },
+    {
+      "source": "/explorar",
+      "destination": "/explorar/",
+      "permanent": false
+    },
+    {
+      "source": "/metodo",
+      "destination": "/explorar/",
+      "permanent": false
+    },
+    {
+      "source": "/cve/:id",
+      "destination": "/explorar/",
+      "permanent": false
+    },
+    {
+      "source": "/favicon.svg",
+      "destination": "/explorar/favicon.svg",
+      "permanent": false
+    },
+    {
+      "source": "/favicon-16.png",
+      "destination": "/explorar/favicon-16.png",
+      "permanent": false
+    },
+    {
+      "source": "/favicon-32.png",
+      "destination": "/explorar/favicon-32.png",
+      "permanent": false
+    },
+    {
+      "source": "/apple-touch-icon.png",
+      "destination": "/explorar/apple-touch-icon.png",
+      "permanent": false
+    },
+    {
+      "source": "/icon-192.png",
+      "destination": "/explorar/icon-192.png",
+      "permanent": false
+    },
+    {
+      "source": "/icon-512.png",
+      "destination": "/explorar/icon-512.png",
+      "permanent": false
+    },
+    {
+      "source": "/maskable-512.png",
+      "destination": "/explorar/maskable-512.png",
+      "permanent": false
+    },
+    {
+      "source": "/manifest.webmanifest",
+      "destination": "/explorar/manifest.webmanifest",
+      "permanent": false
+    },
+    {
+      "source": "/avisos.txt",
+      "destination": "/explorar/avisos.txt",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+          "value": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
         },
         {
           "key": "X-Content-Type-Options",
