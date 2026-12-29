@@ -1,3 +1,14 @@
+# VulnAtlas · Adelanto de V2
+
+La edición pública es una muestra estática. La raíz dirige a [/explorar/](https://vulnatlas.vercel.app/explorar/). La actualización automática está en desarrollo.
+
+- CISA KEV reúne vulnerabilidades con explotación documentada. La edición 2026.12.23 contiene 1.867 CVE. Se publicó el 23/12/2026 y se descargó el 25/12/2026.
+- Las 29 publicaciones se revisaron el 28/12/2026. Las fechas de cada ficha dependen del comunicado. Las ubicaciones de referencia no identifican el origen de un ataque.
+- El paquete se generó el 29/12/2026 a las 08:25 UTC. Sus 12 huellas se comprueban con `node scripts/static-rc3.mjs`. La salida es `dist/rc3`. SHA-256 del manifiesto `ab309c86906b8fac673d3003b748e528006615528d60adde1f18a877f460f9ef`.
+- [Avisos y licencias](explorar/avisos.txt). La versión anterior queda en el historial. Los comandos de V1 que siguen son históricos y no generan la web activa.
+
+## Archivo de V1
+
 # VulnAtlas · RUBENS
 
 Me interesa cómo se conectan el desarrollo, los sistemas y la ciberseguridad. Creé este mapa para seguir una vulnerabilidad desde un producto hasta su aviso y su corrección. Busca «PHP», abre una ficha y compara la versión con la fuente original. El nodo central vuelve un nivel. **Solo KEV** filtra por explotación conocida.

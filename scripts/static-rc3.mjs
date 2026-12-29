@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 
 const output = 'dist/rc3';
 const preview = {
-  "app.js": "351bef64872be593b854802ceb9ac8bc41d6d9de8ec8c9179debef303027f2c4",
+  "app.js": "41c167630f480530b7ade05976c2b971c6da6201ebf0f2628d3215e16d9a5b05",
   "style.css": "1e0bff07f81356d8f98ab424974bf758e86956ecea7d8763c8955003952bbe39",
   "avisos.txt": "849e3671d71824d663e2b0149b888f93e075251b41817a4c0d0be2ddbcede50d",
   "apple-touch-icon.png": "990bc129692fd204c2cfb497a094115e462fc0628a0fa5f79d1c0d8db2a0bc3d",
@@ -19,7 +19,7 @@ const preview = {
 };
 
 const digest = data => createHash('sha256').update(data).digest('hex');
-assert.equal(digest(JSON.stringify(preview, null, 2)), '17a814d4f529faf793c2c92e9d258b14fc4bb20dfa2d4f9615c8237f98de2cbc');
+assert.equal(digest(JSON.stringify(preview, null, 2)), 'ab309c86906b8fac673d3003b748e528006615528d60adde1f18a877f460f9ef');
 await mkdir(output + '/explorar', { recursive: true });
 await writeFile(output + '/robots.txt', 'User-agent: *\nAllow: /\n');
 assert.deepEqual((await readdir(output)).sort(), ['explorar', 'robots.txt']);
