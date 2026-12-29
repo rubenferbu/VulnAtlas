@@ -19,6 +19,11 @@ export function listen(port = 4173) {
   }))
     add('/' + file, file, mime);
   add('/', 'index.html');
+  add('/explorar/', 'explorar/index.html');
+  for (const [name, file] of [...files]) {
+    if (name !== '/robots.txt' && name !== '/' && name !== '/explorar/')
+      add('/explorar' + name, 'explorar' + name, file.type);
+  }
   add('/404', '404.html');
   add('/metodo', 'metodo.html');
   for (const [, path] of files

@@ -9,6 +9,7 @@ export function App({ entries }: { entries: Entry[] }) {
         <img width="32" height="32" alt="" src="/favicon.svg" />
         <strong>RUBENS</strong>
         <span>Curiosidad sin límites</span>
+        <a className="method" href="/explorar/">Explorar V2</a>
         <a className="method" href="/metodo">
           Método
         </a>

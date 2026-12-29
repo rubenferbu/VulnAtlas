@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "RUBENS · VulnAtlas KEV RC3",
+  "short_name": "Atlas KEV RC3",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#1B1F2B",
+  "background_color": "#1B1F2B",
+  "description": "Muestra de 12 países · CISA KEV 2026.12.23",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
